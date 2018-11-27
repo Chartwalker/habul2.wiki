@@ -1,2 +1,2 @@
 # Deutsche Anleitung
-# English Manual
+# english manual
