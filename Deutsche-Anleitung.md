@@ -17,7 +17,7 @@ Also investieren wir doch lieber die 500h die zur Spamabwehr so oder so noch auf
 **Allein geht man ein - gemeinsam schaffen wir das also let's go!**
 
 ## Sponsoring
-Die Hälfte des Sponsorengelder dieses Projekts geht an das Medienprojekt BV240 zur Aufklärung über das was hier ist und das was hier nicht ist, andernfalls wird das Ankommen in der Realität einer Weltwirtschaftskrise brutal. Wenn Du nicht weißt worum es geht, dann zieh den Finger und lese mal die Rubrik Deutschland und Cartons bei [Hartgeld.com](http://www.hartgeld.com)
+Die Hälfte des Sponsorengelder dieses Projekts geht an das [Medienprojekt Kaiserrundfunk zur Aufklärung über das was hier wirklich ist und das was hier nach Aktenlage nicht ist](https://www.patreon.com/kaiserrundfunk) , andernfalls wird das Ankommen in der Realität einer Weltwirtschaftskrise brutal. Wenn Du nicht weißt worum es geht, dann zieh den Finger und lese mal die Rubrik Deutschland und Cartons bei [Hartgeld.com](http://www.hartgeld.com)
 ## Vorgehensweise
 
 ## Bestandsaufnahme
