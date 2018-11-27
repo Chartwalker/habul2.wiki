@@ -15,5 +15,10 @@ Es ist also an der Zeit die Ärmel hochzukrämpeln und diesen Mißständen endli
 Also investieren wir doch lieber die 500h die zur Spamabwehr aufgewendet werden in einem Jahr um in allen Folgejahren Habul wieder lauffähig zu bekommen und es um weitere Fähigkeiten - bis hin vorbereiteten DSGVO-Unterlassungserklärungen und anwaltlichen Abwahnbriefen, Filtergenerator und Anbindung an das Mozilla-Antispamkonzept auszubauen und dann pfänden wir die ganze arbeitsscheu Spamindustrie solange bis sie Konkurs anmelden muss. Allein geht man ein - gemeinsam schaffen wir das also let's go!
 ## Vorgehensweise
 
-### Bestandsaufnahme
-Zunächst
+## Bestandsaufnahme
+Zunächst geht es mal darum herauszufinden was ist Kunst und was kann weg, also was vom alten Modul noch verwendbar ist und was gelöscht werden kann. 
+
+### TODO-Liste
+* Die MPL 1.1 wird von github nicht mehr unterstützt, also MPL 2.0
+* die sonst übliche Vorgehensweise mit makefiles entfällt, da hier alles mit Scripten läuft und entsprechend fehleranfällig sind Links in leere, folglich wurden im ersten Schritt alle Habul1-Referenzen, die nicht direkt in das alte Modell verweisen in Habul2 umbenannt und im zweiten Schritt die Habul2-Referenzen auf das neue Modell umgebogen.
+* 
