@@ -1,5 +1,5 @@
-===Deutsche Anleitung===
-==Motivation==
+# Deutsche Anleitung
+## Motivation
 Seit Firefox 60.* sind bestimmte Mechanismen ohne lange Vorlaufzeit und ohne hinreichend aktualisierte Dokumention zur rechtzeitigen Selbsthilfe vor der Umstellung einfach so mit "ich darf das" entfernt worden. 
 
 Das ist typisch für Communities, die mehr gealterte Scriptkiddies als den ausgebildete Servicetechniker sind, sie sind zwar sehr schnell, wenn es darum geht etwas zusammenzuhacken was bei ihnen dank rüder Patches und undokumentieren Änderungen in der Registry zwar läuft, aber schlecht wenn es darum geht beim Anwender einen reibungslose Umstellung ohne "dirty hacks" zu bewirken. Man spart sich die Mühe eines Ablaufplanes und der Bereitstellung von Developerdocs und zieht sich lieber dran hoch den Neustart wegen Plugin-Installation generell zu verbieten, statt sich daran zu erinnern, daß das Emailporgramm schon regulär jeden Tag oder jede Schicht neu gestartet und beendet wird - soviel zum Thema Übertreibung und Herbeireden von Problemem, die keine sind.
@@ -13,6 +13,7 @@ Es ist also an der Zeit die Ärmel hochzukrämpeln und diesen Mißständen endli
 Also investieren wir doch lieber die 500h in einem Jahr um im Folgejahr Habul wieder lauffähig zu bekommen und es um weitere Fähigkeiten - bis hin vorbereiteten DSGVO-Unterlassungserklärungen und anwaltlichen Abwahnbriefen auszubauen und pfänden wir die arbeitsscheu Spamindustrie solange bis sie Konkurs anmelden muss. 
 
 let' go!
-==Vorgehensweise==
+## Vorgehensweise
+
+### Bestandsaufnahme
 Zunächst
-=Bestandsaufnahme=
